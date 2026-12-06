@@ -25,7 +25,7 @@ Forrás: [SuliMérleg – külön gimnáziumi és technikumi kompetenciaadatok](
 - **0051: általános gimnázium angol nyelvi előkészítővel, 1+4 év**, egy tervezett osztály. A technikumi képzések nem részei ennek a választásnak.
 - NYEK-ben heti **12 angolóra és 6 második idegen nyelvi óra**. Második nyelv: német, olasz, spanyol vagy orosz, a csoportok létszámától függően; a választott nyelv nem garantált.
 - A tájékoztató tandíjmentes képzést hirdet; minden egyéb rendszeres költség tisztázandó.
-- Keletitől **3 perc / 240 m gyalog** a november 13-i Maps-ellenőrzés szerint. Az órakezdés és a teljes reggeli ingázás még nincs ellenőrizve.
+- Keletitől **3 perc / 240 m gyalog** a november 13-i Maps-ellenőrzés szerint. **Teljes reggeli út (Maps, 2026. dec. 9.):** IR85 Máriabesnyő 7:02 → Keleti 7:35, érkezés **7:39**. Gyalog indulva 6:41-kor, összesen 58 perc; kerékpárral az állomásig kb. 49 perc. [Részletek](../K%C3%B6zleked%C3%A9s.md). Az órakezdés még nincs igazolva.
 
 ## Pontszámítás
 

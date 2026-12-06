@@ -1,6 +1,6 @@
 # Felvételi naptár – 2027. szeptemberi belépés
 
-**Cél:** nyolcadik utáni felvételi a **2027/2028-as tanévre**. Iskolák: TIG, JPP, Szerb Antal, VIK, Bárdos, Aszód EGA, VERKA, Gábor Dénes (Isaszeg).
+**Cél:** nyolcadik utáni felvételi a **2027/2028-as tanévre**. Iskolák: TIG, JPP, Szerb Antal, VIK, Bárdos, Európa 2000, Aszód EGA, VERKA, Gábor Dénes (Isaszeg).
 
 **Időzóna:** magyar helyi idő (Europe/Budapest). Az országos dátumok a 2026/2027-es tanévrendelet 1. melléklete alapján szerepelnek. Az iskolai eseményeket utoljára **2026. november 13-án** ellenőriztük; [részletes ellenőrzés és forráskorlátok](Arch%C3%ADvum/2026-11-13%20%E2%80%93%20felv%C3%A9teli%20friss%C3%ADt%C3%A9s.md). Indulás előtt újra ellenőrizendők. A még ismeretlen időpontokat külön jelöljük.
 
@@ -19,6 +19,7 @@
 
 - [VIK](Iskol%C3%A1k/VIK.md): következő nyílt nap és egyéni szóbeli időpont ellenőrizendő.
 - [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md): november 4-i nyílt nap elmúlt; új látogatási lehetőség egyeztetendő. A hivatalos tájékoztató **2027. március 8–10.** közé teszi a szóbeliket.
+- [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md): **2027. január 14., 17:00** személyes esti tájékoztató, regisztrációval. A szóbelik március 1–19. között lesznek; a 4020-as film és média tagozatra külön feladatok várhatók (film megnézése, bemutatkozó videó, portfólió).
 - Mindkét iskolánál fontos a tényleges emelt érettségi felkészítés, eredmények és órakezdés megismerése.
 
 ## Legfontosabb határidők

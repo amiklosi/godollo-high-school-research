@@ -8,4 +8,4 @@ Magyar nyelvű iskolaválasztási jegyzetek a 2027/2028-as középiskolai felvé
 - **Dokumentumok:** iskolai értékelések jegyzéke; a személyes PDF-ek csak helyben érhetők el, a Git nem tartalmazza őket.
 - **Archívum:** dátumozott kutatási frissítések és források.
 
-A mappa Obsidianban tárként megnyitható. A külön, Documents alatti Obsidian-tár és ez a Git-mappa önálló példány; nincs köztük automatikus szinkronizálás.
+A mappa Obsidianban tárként megnyitható. A `~/Documents/Felveteli 2027` Obsidian-tár szimbolikus link erre a Git-mappára, így ugyanazokat a fájlokat látja. Az Obsidian saját beállításai (`.obsidian/`) nincsenek verziókezelve.

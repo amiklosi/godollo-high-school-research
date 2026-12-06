@@ -30,7 +30,7 @@ Alsóerdősori Bárdos Lajos Általános Iskola és Gimnázium; **OM 100566**, *
 
 Minden tagozaton az első idegen nyelv **angol**, a második **német**. A 0001 illeszkedik legközvetlenebbül a TIG angolos választásaihoz; a tagozat végleges kiválasztása még nem történt meg. A tájékoztató szerint a 11. évfolyamon választható mozgóképkultúra és médiaismeret, 12.-ben kötelező; ez nem külön média szak.
 
-Keletitől **10 perc / 750 m gyalog**, tehát nagyjából a JPP sétájával azonos idő. Az órakezdés és a teljes reggeli ingázás még ellenőrizendő.
+Keletitől **10 perc / 750 m gyalog**, tehát nagyjából a JPP sétájával azonos idő. **Teljes reggeli út (Maps, 2026. dec. 9.):** IR85 Máriabesnyő 7:02 → Keleti 7:35, érkezés **7:46**. Gyalog indulva 6:41-kor, összesen 65 perc; kerékpárral az állomásig kb. 56 perc. 8:00-s kezdésnél szűk a tartalék. [Részletek](../K%C3%B6zleked%C3%A9s.md). Az órakezdés még nincs igazolva.
 
 ## Pontszámítás
 
