@@ -1,6 +1,6 @@
 # Felvételi naptár – 2027. szeptemberi belépés
 
-**Cél:** nyolcadik utáni felvételi a **2027/2028-as tanévre**. Iskolák: TIG, JPP, Szerb Antal, VIK, Bárdos, Európa 2000, Aszód EGA, VERKA, Gábor Dénes (Isaszeg).
+**Cél:** nyolcadik utáni felvételi a **2027/2028-as tanévre**. Iskolák: TIG, JPP, Szerb Antal, Bárdos, Európa 2000, Aszód EGA, VERKA, Gábor Dénes (Isaszeg).
 
 **Időzóna:** magyar helyi idő (Europe/Budapest). Az országos dátumok a 2026/2027-es tanévrendelet 1. melléklete alapján szerepelnek. Az iskolai eseményeket utoljára **2026. november 13-án** ellenőriztük; [részletes ellenőrzés és forráskorlátok](Arch%C3%ADvum/2026-11-13%20%E2%80%93%20felv%C3%A9teli%20friss%C3%ADt%C3%A9s.md). Indulás előtt újra ellenőrizendők. A még ismeretlen időpontokat külön jelöljük.
 
@@ -15,9 +15,8 @@
 - **December 1.:** központi írásbeli jelentkezési határidő. Mindkét decemberi látogatás ezután van.
 - **EGA:** tisztázandó a szóbeli napja: az új hirdetmény **március 6-ot**, a PDF **március 13-at** közöl.
 
-## Új jelöltek: VIK és Bárdos
+## Új jelöltek: Bárdos és Európa 2000
 
-- [VIK](Iskol%C3%A1k/VIK.md): következő nyílt nap és egyéni szóbeli időpont ellenőrizendő.
 - [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md): november 4-i nyílt nap elmúlt; új látogatási lehetőség egyeztetendő. A hivatalos tájékoztató **2027. március 8–10.** közé teszi a szóbeliket.
 - [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md): **2027. január 14., 17:00** személyes esti tájékoztató, regisztrációval. A szóbelik március 1–19. között lesznek; a 4020-as film és média tagozatra külön feladatok várhatók (film megnézése, bemutatkozó videó, portfólió).
 - Mindkét iskolánál fontos a tényleges emelt érettségi felkészítés, eredmények és órakezdés megismerése.
@@ -60,7 +59,7 @@
 
 - [ ] JPP november 24-i diákórák lefoglalása; szülőknek nem kell külön jelentkezni.
 - [ ] Ha volt Szerb-látogatás, a tapasztalatok és kérdések rögzítése.
-- [ ] TIG/VERKA/Isaszeg még elérhető alkalmainak foglalása; EGA novemberi napjai elmúltak. VIK/Bárdos következő látogatási lehetősége ellenőrizendő.
+- [ ] TIG/VERKA/Isaszeg még elérhető alkalmainak foglalása; EGA novemberi napjai elmúltak. Bárdos következő látogatási lehetősége ellenőrizendő.
 - [ ] BPS-mentorral egyeztetés a JPP belső továbbhaladásról és a KIFIR-ről.
 - [ ] Lelkészi dokumentumok és motivációs levelek előkészítése.
 - [ ] EGA keresztségi jogosultságának vagy egyedi igazgatói engedélyének tisztázása.
@@ -102,7 +101,7 @@
 | **Ápr. 22.** | Iskolai rangsorok továbbítása az OH-nak | Adminisztratív mérföldkő, nem új családi határidő. |
 | **Ápr. 29.** | OH-egyeztetés eredménye az iskoláknak | A családok hivatalos értesítése ezt követi. |
 
-Még hiányzik: az egyéni TIG/VERKA-időpontok, a VIK/Bárdos egyéni beosztása és a JPP beszélgetéseinek/próbanapjainak/döntéseinek ütemezése. A Szerb 0021-en nincs szóbeli; a megszűnt 0031 nem választható.
+Még hiányzik: az egyéni TIG/VERKA-időpontok, a Bárdos egyéni beosztása és a JPP beszélgetéseinek/próbanapjainak/döntéseinek ütemezése. A Szerb 0021-en nincs szóbeli; a megszűnt 0031 nem választható.
 
 ## Május–szeptember: döntések és beiratkozás
 

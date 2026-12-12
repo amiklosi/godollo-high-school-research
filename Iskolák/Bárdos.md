@@ -48,7 +48,7 @@ Keletitől **10 perc / 750 m gyalog**, tehát nagyjából a JPP sétájával azo
 | 0002 | 100 |
 | 0003 | 101 |
 
-Forrás: Sulinavigátor. A 2026-os szóbeli küszöbként 70 pontot is közöl, de ez nem igazolt 2027-es minimum. A történeti számok és a jelenlegi képlet nem jelentenek felvételi garanciát. **A 150-es skálát nem szabad a TIG/VIK/GD 200 pontos rendszerével közvetlenül összevetni.**
+Forrás: Sulinavigátor. A 2026-os szóbeli küszöbként 70 pontot is közöl, de ez nem igazolt 2027-es minimum. A történeti számok és a jelenlegi képlet nem jelentenek felvételi garanciát. **A 150-es skálát nem szabad a TIG/GD 200 pontos rendszerével közvetlenül összevetni.**
 
 ## Látogatás és időpontok
 

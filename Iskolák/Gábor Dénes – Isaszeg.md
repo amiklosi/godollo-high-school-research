@@ -4,7 +4,7 @@
 
 ## Tartalékiskolák értékelése – 2026. november 13.
 
-**Új következtetés: GD felvételi tartalék szerepe indokolható, de az akadémiai minimumigényt nem tekintjük automatikusan teljesítettnek. Bárdos előzetesen erősebb jelölt; VIK és GD sorrendje feltételes.**
+**Új következtetés: GD felvételi tartalék szerepe indokolható, de az akadémiai minimumigényt nem tekintjük automatikusan teljesítettnek. Bárdos előzetesen erősebb jelölt.**
 
 SuliMérleg, 2026, **gimnáziumi 10. évfolyam**: matematika **1609 / 1729**, szövegértés **1550 / 1677** (iskola / gimnáziumi átlag); mindkettőt gyengébbnek jelöli. Az általános iskola és technikum adatait nem helyettesítjük be. A teljes intézmény 24%-os emeltvizsga-aránya nem tiszta gimnáziumi mutató.
 

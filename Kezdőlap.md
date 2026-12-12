@@ -14,7 +14,7 @@ Nyolcadik utáni iskolaválasztás Gödöllőn és környékén, a **2027/2028-a
 | **4.** | **Budapest School JPP** | Itt még nincs rögzítve | Nincs összehasonlítható számszerű küszöb |
 | **5.** | **Gábor Dénes, Isaszeg – általános gimnázium, 4 év** | **0002** | **93/200** |
 
-A három TIG-képzés a történeti végső ponthatár csökkenő sorrendjében szerepel; utánuk JPP, majd az isaszegi általános gimnázium következik. **A TIG emelt német (1030) nincs a listán.** A ponthatárok történeti viszonyítási adatok, nem a következő felvételi garanciái. **VIK, Bárdos és Európa 2000 újonnan felvett jelöltek; a számozott sorrendben még nincs kijelölt helyük.** A többi kutatott iskola háttérlehetőség.
+A három TIG-képzés a történeti végső ponthatár csökkenő sorrendjében szerepel; utánuk JPP, majd az isaszegi általános gimnázium következik. **A TIG emelt német (1030) nincs a listán.** A ponthatárok történeti viszonyítási adatok, nem a következő felvételi garanciái. **Bárdos és Európa 2000 újonnan felvett jelöltek; a számozott sorrendben még nincs kijelölt helyük.** A többi kutatott iskola háttérlehetőség.
 
 ## Innen indulj
 
@@ -33,7 +33,6 @@ Minden iskola jegyzetében együtt szerepel a bemutatás, felvételi, pontszám�
 
 ### Új jelöltek – sorrendjük még nincs rögzítve
 
-- [VIK](Iskol%C3%A1k/VIK.md)
 - [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md)
 - [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md) – film és média tagozat, magániskola
 

@@ -12,7 +12,7 @@
 | **4.** | **Budapest School JPP** | Itt még nincs rögzítve | Nincs összehasonlítható számszerű küszöb |
 | **5.** | **Gábor Dénes, Isaszeg – általános gimnázium, 4 év** | **0002** | **93/200** |
 
-A három TIG-képzés a történeti végső ponthatár csökkenő sorrendjében szerepel; utánuk JPP, majd az isaszegi általános gimnázium következik. **A TIG emelt német (1030) nincs a listán.** A ponthatárok történeti viszonyítási adatok, nem a következő felvételi garanciái. **VIK, Bárdos és Európa 2000 újonnan felvett jelöltek; a számozott sorrendben még nincs kijelölt helyük.** A többi kutatott iskola háttérlehetőség.
+A három TIG-képzés a történeti végső ponthatár csökkenő sorrendjében szerepel; utánuk JPP, majd az isaszegi általános gimnázium következik. **A TIG emelt német (1030) nincs a listán.** A ponthatárok történeti viszonyítási adatok, nem a következő felvételi garanciái. **Bárdos és Európa 2000 újonnan felvett jelöltek; a számozott sorrendben még nincs kijelölt helyük.** A többi kutatott iskola háttérlehetőség.
 
 [Kezdőlap](Kezd%C5%91lap.md) · [Összehasonlítás](%C3%96sszehasonl%C3%ADt%C3%A1s.md) · [Naptár](Napt%C3%A1r.md) · [Közlekedés](K%C3%B6zleked%C3%A9s.md)
 
@@ -38,17 +38,16 @@ A három TIG-képzés a történeti végső ponthatár csökkenő sorrendjében 
 
 6. **Vizsgáljuk meg az isaszegi Gábor Dénest (SZISZI) mint potenciálisan kevésbé szelektív alternatívát.** Aktuális 2027/2028-as kínálata: **0002 négyéves általános gimnázium**, **0001 ötéves informatikai rendszer- és alkalmazásüzemeltető technikum**. Fenntartója a **Magyar Pünkösdi Egyház**, nem világi állami iskola. A vallási elvárások és összevethető tanulmányi eredmények még tisztázandók. Nyílt napok: **2026. november 4. és december 3., 08:00**. [Kutatás](Iskol%C3%A1k/G%C3%A1bor%20D%C3%A9nes%20%E2%80%93%20Isaszeg.md#R%C3%A9szletes%20felv%C3%A9teli%20tudnival%C3%B3k).
 
-## Új jelöltek: VIK és Bárdos
+## Új jelöltek: Bárdos és Európa 2000
 
-**2026. november 13.:** Mindkettő bekerült a vizsgálandó iskolák közé; a korábban rögzített öt hely sorrendje változatlan, az új jelöltek helye még eldöntendő.
+**2026. november 13.:** Bárdos bekerült a vizsgálandó iskolák közé; a korábban rögzített öt hely sorrendje változatlan, az új jelöltek helye még eldöntendő.
 
 | Iskola | Képzés | Pontszámítás | 2026-os történeti végső pont | Keletitől gyalog |
 |---|---|---|---:|---:|
-| [VIK](Iskol%C3%A1k/VIK.md) | 0051 általános gimnázium, angol NYEK, 1+4 év | 50 hozott + 100 írásbeli + 50 szóbeli | 91; jelenlegi maximum 200 | 3 perc / 240 m |
 | [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md) | 0001 angol / 0002 matematika / 0003 komplex humán, 4 év | Külsősök: 40 hozott + 75 súlyozott írásbeli + 35 szóbeli | 100 / 100 / 101; jelenlegi maximum 150 | 10 perc / 750 m |
 | [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md) | **4020 film és média**, 4010 általános, 4040 vállalkozás, 4050 bilingual; 4 év | 50 hozott + 100 írásbeli + 50 szóbeli | Végső ponthatár nincs; a 2026-os ideiglenes rangsor 20. helyén a 4020-nál 142 pont állt | Zugló, Gizella út; nem ellenőrizve |
 
-A történeti pontok forrása a jegyzetekben hivatkozott Sulinavigátor; a jelenlegi képleteket a hivatalos 2027/2028-as tájékoztatók adják. Eltérő pontozásból nem következik közvetlenül azonos nehézség vagy iskolai színvonal. VIK felvételi hozzáférhetősége alapján lehet alternatíva GD mellett; Bárdos angolos profilja illik a TIG-választásokhoz. **Az új eredményalapú értékelés Bárdost támogatja elsőként: átlagos gimnáziumi alapok és erősebb angol. VIK vegyes eredményű, feltételes tartalék; GD-nél is látható akadémiai kockázat.** A részletes számok és forráskorlátok az iskolajegyzetekben szerepelnek. Előzetes szakmai javaslat: Bárdos GD elé; VIK/GD sorrendjéhez a gimnáziumi közeg és emelt felkészítés vizsgálata szükséges. Ez nem változtatja meg automatikusan a család rögzített sorrendjét.
+A történeti pontok forrása a jegyzetekben hivatkozott Sulinavigátor; a jelenlegi képleteket a hivatalos 2027/2028-as tájékoztatók adják. Eltérő pontozásból nem következik közvetlenül azonos nehézség vagy iskolai színvonal. Bárdos angolos profilja illik a TIG-választásokhoz. **Az új eredményalapú értékelés Bárdost támogatja elsőként: átlagos gimnáziumi alapok és erősebb angol. GD-nél látható akadémiai kockázat.** A részletes számok és forráskorlátok az iskolajegyzetekben szerepelnek. Előzetes szakmai javaslat: Bárdos GD elé. Ez nem változtatja meg automatikusan a család rögzített sorrendjét.
 
 **Európa 2000 (2026. december 6.):** alapítványi magángimnázium Zuglóban, havi **180 000 Ft**-os hozzájárulással. A **4020-as film és média tagozat** (heti 4 óra) illik a legjobban Kion érdeklődéséhez. Az angol erős, a 10. évfolyamos szövegértés 2026-ban jóval a gimnáziumi átlag alatt volt. Részletek: [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md).
 
@@ -76,7 +75,6 @@ Források: [BPS JPP GYIK](https://opendays.budapestschool.org/gyik/), [Szerb hiv
 
 ## Iskolák részletesen
 
-- [VIK](Iskol%C3%A1k/VIK.md)
 - [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md)
 - [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md)
 
@@ -183,7 +181,7 @@ Az iskolaspecifikus kérdéseket az egyes iskolák jegyzeteibe rendeztük.
    - angol szövegértés és képleírás;
    - digitális kultúránál algoritmikus-logikai feladatok és digitális alapismeretek.
 1. 2026 október–novemberben töltsük le minden iskola **2027/2028-as hivatalos felvételi tájékoztatóját**.
-2. Menjünk el nyílt napra: TIG, VERKA, VIK, Bárdos, BPS JPP, Szerb; a VERKA aktuális dátumáért figyeljük a felvételi oldalt.
+2. Menjünk el nyílt napra: TIG, VERKA, Bárdos, BPS JPP, Szerb; a VERKA aktuális dátumáért figyeljük a felvételi oldalt.
 3. Próbáljuk ki a BPS és Szerb útvonalát hétköznap reggel, tényleges becsengetésre.
 4. A végső sorrendet a gyermekkel közösen, valódi preferencia szerint adjuk meg.
 
@@ -212,7 +210,6 @@ A történeti ponthatárok többnyire a lezárt **2026/2027-es felvételiből** 
 
 | Iskola | Hozott pont | Maximum | Megjegyzés |
 |---|---:|---:|---|
-| [VIK](Iskol%C3%A1k/VIK.md#Pontsz%C3%A1m%C3%ADt%C3%A1s) | **50** | 50 | Öt tárgy, 7. év vége és 8. félév |
 | [Bárdos](Iskol%C3%A1k/B%C3%A1rdos.md#Pontsz%C3%A1m%C3%ADt%C3%A1s) | **40** | 40 | Külsős jelentkező; négy tárgy, 7. év vége és 8. félév |
 | [Európa 2000](Iskol%C3%A1k/Eur%C3%B3pa%202000.md#Pontsz%C3%A1m%C3%ADt%C3%A1s) | **50** | 50 | 7. év vége és 8. félév; a szóbeli behívás 2026-ban 74/150 pontnál volt |
 | [Török Ignác](Iskol%C3%A1k/T%C3%B6r%C3%B6k%20Ign%C3%A1c.md#Pontsz%C3%A1m%C3%ADt%C3%A1s) | **50** | 50 | Maximális |
